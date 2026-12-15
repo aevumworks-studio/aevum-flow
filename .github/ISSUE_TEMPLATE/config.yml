@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ideas and questions / Ideas y preguntas
+    url: https://github.com/OWNER/aevum-flow/discussions
+    about: Use Discussions for suggestions and conversations (replace OWNER when the repository is created).
+  - name: Security / Seguridad
+    url: https://github.com/OWNER/aevum-flow/security
+    about: Report vulnerabilities privately. Never in a public issue.

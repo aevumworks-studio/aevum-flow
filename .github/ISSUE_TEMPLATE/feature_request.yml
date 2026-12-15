@@ -1,0 +1,20 @@
+name: Feature request / Sugerencia
+description: Suggest an improvement (discussions are preferred for open ideas)
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes: {label: "What problem would this solve? / ¿Qué problema resolvería?"}
+    validations: {required: true}
+  - type: textarea
+    id: frequency
+    attributes: {label: "How often would you use it? / ¿Con qué frecuencia lo usarías?"}
+  - type: textarea
+    id: today
+    attributes: {label: "How do you solve it today? / ¿Cómo lo resuelves hoy?"}
+  - type: dropdown
+    id: willingness
+    attributes:
+      label: "Would this make Plus ($10/month) worth it for you?"
+      options: ["Yes", "Maybe", "No", "Prefer not to say"]

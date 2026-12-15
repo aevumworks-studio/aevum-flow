@@ -1,0 +1,37 @@
+name: Bug report / Reporte de error
+description: Report a problem in ÆVUM FLOW (never include personal documents)
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do NOT attach personal documents, credentials or confidential data.
+        No adjuntes documentos personales ni datos confidenciales.
+  - type: input
+    id: os
+    attributes: {label: "Operating system / Sistema operativo", placeholder: "Ubuntu 24.04 x86_64"}
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes: {label: "FLOW version", placeholder: "Founders Beta v0.1.0"}
+    validations: {required: true}
+  - type: input
+    id: tool
+    attributes: {label: "Tool / Herramienta"}
+    validations: {required: true}
+  - type: textarea
+    id: observed
+    attributes: {label: "Observed problem / Problema observado"}
+    validations: {required: true}
+  - type: textarea
+    id: expected
+    attributes: {label: "Expected result / Resultado esperado"}
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes: {label: "Steps to reproduce / Pasos para reproducirlo"}
+    validations: {required: true}
+  - type: textarea
+    id: screenshot
+    attributes: {label: "Screenshot (optional, no private information)"}

@@ -1,0 +1,22 @@
+name: "Necesidad / Need"
+description: "Cuentanos que necesitas resolver / Tell us what you need to solve"
+title: "[Necesidad] "
+labels: ["need"]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: "Problema / Problem"
+      description: "Que tarea te quita tiempo hoy? Sin documentos reales ni datos de clientes. / What task wastes your time? No real documents or client data."
+    validations: { required: true }
+  - type: textarea
+    id: hoy
+    attributes:
+      label: "Como lo resuelves hoy / How you solve it today"
+    validations: { required: false }
+  - type: dropdown
+    id: frecuencia
+    attributes:
+      label: "Frecuencia / Frequency"
+      options: ["Diario / Daily", "Semanal / Weekly", "Mensual / Monthly", "Ocasional / Occasional"]
+    validations: { required: true }

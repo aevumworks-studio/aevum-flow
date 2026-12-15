@@ -1,0 +1,27 @@
+name: "Experiencia humana 20 min / 20-min human test"
+description: "Prueba guiada de 20 minutos sin ayuda / Guided 20-minute test without help"
+title: "[Experiencia] "
+labels: ["human-test"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Prueba sin ayuda (~20 min): 1) ONECLICK con la demo, 2) un lote (BATCH),
+        3) OCR de una factura de ejemplo, 4) limpieza Excel/CSV, 5) pantalla Planes.
+        No subas documentos reales. / No real documents, please.
+  - type: textarea
+    id: logro
+    attributes:
+      label: "Que lograste sin ayuda / What you completed unaided"
+    validations: { required: true }
+  - type: textarea
+    id: atasco
+    attributes:
+      label: "Donde te atascaste / Where you got stuck"
+    validations: { required: true }
+  - type: dropdown
+    id: claridad
+    attributes:
+      label: "Se entiende para que sirve? / Is its purpose clear?"
+      options: ["Si, claro / Yes", "Mas o menos / Somewhat", "No / No"]
+    validations: { required: true }
